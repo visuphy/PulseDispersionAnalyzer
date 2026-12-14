@@ -392,6 +392,11 @@ small {
     color: #003d80;
 }
 
+/* Stand-in when the site's icon font is missing, as in a local copy. Font Awesome overrides it. */
+:where(.info-icon i)::before {
+    content: "\24D8";
+}
+
 .info-icon::after {
     content: attr(data-tooltip);
     position: absolute;
